@@ -14,3 +14,31 @@
     --badge-bg: #1e293b;           
     --accent: #008000;
 }
+.tema-claro {
+    --bg-light: #f8fafc;          
+    --bg-alt: #e2e8f0;            
+    --text-main: #0f172a;          
+    --text-muted: #1e3a8a;         
+    --badge-bg: #cbd5e1;           
+    --accent: #2563eb;
+}
+
+.tema-cyber {
+    --bg-light: #0d0221;          
+    --bg-alt: #26144b;            
+    --text-main: #39ff14;          
+    --text-muted: #ff007f;         
+    --badge-bg: #000000;           
+    --accent: #ff007f;
+}
+/* --- ESTILOS GERAIS DEVIDAMENTE ACOPLADOS --- */
+html {
+    scroll-behavior: smooth; 
+}
+body {
+    font-family: 'Inter', sans-serif;
+    color: var(--text-main);
+    background-color: var(--bg-light);
+    line-height: 2.0;
+    transition: background-color 0.4s ease, color 0.4s ease;
+}

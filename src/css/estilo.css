@@ -188,3 +188,58 @@ p {
     padding: 10px;
     font-size: 0.9rem;
 }
+.anterior, .proximo {
+    cursor: pointer;
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    padding: 14px;
+    color: white;
+    font-weight: bold;
+    font-size: 1.3rem;
+    background-color: rgba(0, 0, 0, 0.5);
+    user-select: none;
+    transition: 0.3s;
+}
+.proximo { right: 0; border-radius: 4px 0 0 4px; }
+.anterior { left: 0; border-radius: 0 4px 4px 0; }
+.anterior:hover, .proximo:hover { background-color: var(--accent); color: #000; }
+
+.fade {
+    animation: efeitoSuave 0.7s;
+}
+@keyframes efeitoSuave {
+    from { opacity: 0.4; }
+    to { opacity: 1; }
+}
+/* --- DESIGN DO QUIZ INTERATIVO --- */
+.bloco-quiz-container, .bloco-contato-container {
+    display: flex;
+    justify-content: center;
+}
+.quiz-embrulho, .form-embrulho {
+    width: 100%;
+    max-width: 800px;
+    background-color: var(--bg-alt);
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+}
+.cartao-quiz-pergunta {
+    margin-top: 30px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+.titulo-pergunta-quiz {
+    font-weight: bold;
+    font-size: 1.1rem;
+    margin-bottom: 10px;
+}
+.rotulo-opcao-quiz {
+    display: block;
+    padding: 8px;
+    margin: 5px 0;
+    cursor: pointer;
+    border-radius: 4px;
+    transition: 0.2s;
+}

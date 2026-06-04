@@ -66,3 +66,39 @@ body {
     list-style: none;
     gap: 20px;
 }
+.nav-links a {
+    text-decoration: none;
+    color: #94a3b8;
+    font-weight: 600;
+    font-size: 0.9rem;
+    padding: 8px 12px;
+    border-radius: 6px;
+    transition: all 0.4s ease;
+}
+
+.nav-links a:hover, 
+.nav-links a.active {
+    color: var(--text-main);
+    background-color: var(--badge-bg);
+}
+
+/* Painel Seletor de Cores (Temas) */
+.seletor-temas {
+    display: flex;
+    gap: 10px;
+}
+.btn-tema {
+    background-color: transparent;
+    color: #ffffff;
+    border: 1px solid var(--text-muted);
+    padding: 6px 12px;
+    border-radius: 4px;
+    font-size: 0.8rem;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+.btn-tema:hover {
+    background-color: var(--text-muted);
+    color: #ffffff;
+}

@@ -243,3 +243,35 @@ p {
     border-radius: 4px;
     transition: 0.2s;
 }
+.rotulo-opcao-quiz:hover {
+    background-color: rgba(255, 255, 255, 0.05);
+}
+.rotulo-opcao-quiz input {
+    margin-right: 10px;
+}
+#btn-validar-quiz, #btn-submeter-form {
+    background-color: var(--accent);
+    color: #ffffff;
+    border: none;
+    padding: 15px;
+    width: 100%;
+    border-radius: 6px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 30px;
+    transition: 0.3s;
+}
+#btn-validar-quiz:hover, #btn-submeter-form:hover {
+    filter: brightness(1.2);
+}
+/* --- INTERFACES DE FEEDBACK (ERROS E SUCESSOS) --- */
+.mensagem-erro-campo {
+    color: #f87171;
+    font-size: 0.85rem;
+    margin-top: 5px;
+    display: none;
+}
+.escondido {
+    display: none !important;
+}

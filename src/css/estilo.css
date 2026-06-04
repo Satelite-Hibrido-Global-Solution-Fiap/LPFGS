@@ -1,0 +1,363 @@
+/* --- RESET CSS --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* --- CONFIGURAÇÃO DE 3 OPÇÕES DE COR (TEMA) DE FUNDO --- */
+.tema-espaco {
+    --bg-light: #050000;          
+    --bg-alt: #0b0f19;            
+    --text-main: #ffffff;          
+    --text-muted: #008000;         
+    --badge-bg: #1e293b;           
+    --accent: #008000;
+}
+
+.tema-claro {
+    --bg-light: #f8fafc;          
+    --bg-alt: #e2e8f0;            
+    --text-main: #0f172a;          
+    --text-muted: #1e3a8a;         
+    --badge-bg: #cbd5e1;           
+    --accent: #2563eb;
+}
+
+.tema-cyber {
+    --bg-light: #0d0221;          
+    --bg-alt: #26144b;            
+    --text-main: #39ff14;          
+    --text-muted: #ff007f;         
+    --badge-bg: #000000;           
+    --accent: #ff007f;
+}
+
+/* --- ESTILOS GERAIS DEVIDAMENTE ACOPLADOS --- */
+html {
+    scroll-behavior: smooth; 
+}
+body {
+    font-family: 'Inter', sans-serif;
+    color: var(--text-main);
+    background-color: var(--bg-light);
+    line-height: 2.0;
+    transition: background-color 0.4s ease, color 0.4s ease;
+}
+
+/* --- HEADER & MENU --- */
+.header {
+    position: sticky;
+    top: 0;
+    background-color: rgba(0, 0, 0, 0.95);
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.5);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    z-index: 1000;
+}
+
+.logo {
+    font-size: 2.2rem;
+    font-weight: 700;
+    color: var(--text-muted);
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #94a3b8;
+    font-weight: 600;
+    font-size: 0.9rem;
+    padding: 8px 12px;
+    border-radius: 6px;
+    transition: all 0.4s ease;
+}
+
+.nav-links a:hover, 
+.nav-links a.active {
+    color: var(--text-main);
+    background-color: var(--badge-bg);
+}
+
+/* Painel Seletor de Cores (Temas) */
+.seletor-temas {
+    display: flex;
+    gap: 10px;
+}
+.btn-tema {
+    background-color: transparent;
+    color: #ffffff;
+    border: 1px solid var(--text-muted);
+    padding: 6px 12px;
+    border-radius: 4px;
+    font-size: 0.8rem;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+.btn-tema:hover {
+    background-color: var(--text-muted);
+    color: #ffffff;
+}
+
+/* --- ESTRUTURA DAS SEÇÕES COM FLEXBOX --- */
+.section-container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 100px 40px;
+    display: flex;
+    align-items: center;
+    gap: 60px;
+}
+
+.bg-alt {
+    background-color: var(--bg-alt) !important;
+    max-width: 100%;
+    padding-left: calc((100% - 1100px) / 2 + 40px);
+    padding-right: calc((100% - 1100px) / 2 + 40px);
+}
+.section-content {
+    flex: 1;
+}
+.section-image {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+
+.section-image img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 12px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+}
+
+.section-badge {
+    display: inline-block;
+    background-color: var(--badge-bg);
+    color: var(--text-main);
+    padding: 4px 12px;
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    border-radius: 50px;
+    margin-bottom: 15px;
+}
+
+h2 {
+    font-size: 2.2rem;
+    margin-bottom: 20px;
+    font-weight: 700;
+}
+
+p {
+    font-size: 1.05rem;
+    color: var(--text-main);
+    margin-bottom: 15px;
+}
+
+/* --- DESIGN DO SLIDESHOW (3 IMAGENS) --- */
+.slideshow-container {
+    flex: 1;
+    position: relative;
+    max-width: 100%;
+    overflow: hidden;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+}
+
+.slide {
+    display: none;
+}
+
+.slide img {
+    width: 100%;
+    height: 320px;
+    object-fit: cover;
+    display: block;
+}
+
+.slide-legenda {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    background-color: rgba(0, 0, 0, 0.85);
+    color: #ffffff;
+    text-align: center;
+    padding: 10px;
+    font-size: 0.9rem;
+}
+
+.anterior, .proximo {
+    cursor: pointer;
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    padding: 14px;
+    color: white;
+    font-weight: bold;
+    font-size: 1.3rem;
+    background-color: rgba(0, 0, 0, 0.5);
+    user-select: none;
+    transition: 0.3s;
+}
+.proximo { right: 0; border-radius: 4px 0 0 4px; }
+.anterior { left: 0; border-radius: 0 4px 4px 0; }
+.anterior:hover, .proximo:hover { background-color: var(--accent); color: #000; }
+
+.fade {
+    animation: efeitoSuave 0.7s;
+}
+@keyframes efeitoSuave {
+    from { opacity: 0.4; }
+    to { opacity: 1; }
+}
+
+/* --- DESIGN DO QUIZ INTERATIVO --- */
+.bloco-quiz-container, .bloco-contato-container {
+    display: flex;
+    justify-content: center;
+}
+.quiz-embrulho, .form-embrulho {
+    width: 100%;
+    max-width: 800px;
+    background-color: var(--bg-alt);
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+}
+.cartao-quiz-pergunta {
+    margin-top: 30px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+.titulo-pergunta-quiz {
+    font-weight: bold;
+    font-size: 1.1rem;
+    margin-bottom: 10px;
+}
+.rotulo-opcao-quiz {
+    display: block;
+    padding: 8px;
+    margin: 5px 0;
+    cursor: pointer;
+    border-radius: 4px;
+    transition: 0.2s;
+}
+.rotulo-opcao-quiz:hover {
+    background-color: rgba(255, 255, 255, 0.05);
+}
+.rotulo-opcao-quiz input {
+    margin-right: 10px;
+}
+#btn-validar-quiz, #btn-submeter-form {
+    background-color: var(--accent);
+    color: #ffffff;
+    border: none;
+    padding: 15px;
+    width: 100%;
+    border-radius: 6px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 30px;
+    transition: 0.3s;
+}
+#btn-validar-quiz:hover, #btn-submeter-form:hover {
+    filter: brightness(1.2);
+}
+
+/* --- INTERFACES DE FEEDBACK (ERROS E SUCESSOS) --- */
+.mensagem-erro-campo {
+    color: #f87171;
+    font-size: 0.85rem;
+    margin-top: 5px;
+    display: none;
+}
+.escondido {
+    display: none !important;
+}
+.caixa-resultado-visivel {
+    margin-top: 25px;
+    padding: 20px;
+    background-color: rgba(56, 189, 248, 0.1);
+    border: 2px dashed var(--accent);
+    border-radius: 6px;
+    text-align: center;
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+.painel-sucesso-visivel {
+    margin-top: 20px;
+    padding: 15px;
+    background-color: #10b981;
+    color: white;
+    border-radius: 6px;
+    text-align: center;
+    font-weight: bold;
+}
+
+/* Estilização dos inputs do formulário */
+.controle-campo {
+    display: flex;
+    flex-direction: column;
+    margin-top: 20px;
+}
+.controle-campo label {
+    font-weight: 600;
+    margin-bottom: 5px;
+}
+.controle-campo input, .controle-campo textarea {
+    padding: 12px;
+    border: 1px solid rgba(255,255,255,0.2);
+    border-radius: 6px;
+    background-color: rgba(0,0,0,0.3);
+    color: #ffffff;
+    font-family: inherit;
+}
+
+/* --- RODAPÉ --- */
+.footer {
+    background-color: #0f172a;
+    color: #94a3b8;
+    text-align: center;
+    padding: 40px 20px;
+    font-size: 0.9rem;
+}
+.integrantes {
+    margin-top: 10px;
+    color: #f1f5f9;
+    font-weight: 600;
+}
+
+/* --- RESPONSIVIDADE --- */
+@media (max-width: 768px) {
+    .header {
+        flex-direction: column;
+        gap: 15px;
+        padding: 15px;
+    }
+    .nav-links {
+        gap: 10px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    .seletor-temas {
+        margin-top: 5px;
+    }
+    .section-container, .bg-alt {
+        flex-direction: column;
+        padding: 60px 20px;
+        gap: 30px;
+    }
+    .section-container:nth-child(even) {
+        flex-direction: column-reverse;
+    }
+}

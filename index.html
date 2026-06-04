@@ -1,38 +1,39 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Global Solution - Fiap - Satelite Inovador </title>
-     <link rel="preconnect" href="https://fonts.googleapis.com">
+    <title>Global Solution - Fiap - Satelite Hibrído</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
-    <!-- Css Externo -->
     <link rel="stylesheet" href="./src/css/estilo.css">
-
 </head>
-<body class="tema-espaço"><header class="header">
-    <div class="logo">INFINITE DREAMS</div>
-    <nav>
-        <ul class="nav-links">
-            <li><a href="#problema" class="nav-item">Problema</a></li>
-            <li><a href="#tecnologia" class="nav-item">Tecnologia</a></li>
-            <li><a href="#objetivos" class="nav-item">Objetivos</a></li>
-            <li><a href="#publico" class="nav-item">Público-Alvo</a></li>
-            <li><a href="#beneficios" class="nav-item">Beneficios</a></li>
-            <li><a href="#aplicação" class="nav-item">Aplicação-dia-a-dia</a></li>
-            <li><a href="#quiz" class="nav-item">Quiz</a></li>
-            <li><a href="#contato" class="nav-item">Contato</a></li>
-        </ul>
-    </nav>
-    <div class="tema-switch">
-        <button onclick="trocarTema('Space')" class="btn-tema">Space</button>
-        <button onclick="trocarTema('Claro')" class="btn-tema">Claro</button>
-        <button onclick="trocarTema('Neon')" class="btn-tema">Neon</button>
-    </div>
-</header>
-<main>
-      <section id="problema" class="section-container">
+<body class="tema-espaco"> <header class="header">
+        <div class="logo">INFINITE DREAMS</div>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="#problema" class="nav-item">Problema</a></li>
+                <li><a href="#tecnologia" class="nav-item">Tecnologia</a></li>
+                <li><a href="#objetivos" class="nav-item">Objetivos</a></li>
+                <li><a href="#publico" class="nav-item">Público-Alvo</a></li>
+                <li><a href="#beneficios" class="nav-item">Benefícios</a></li>
+                <li><a href="#aplicacao" class="nav-item">Aplicação</a></li>
+                <li><a href="#quiz" class="nav-item">Quiz</a></li>
+                <li><a href="#contato" class="nav-item">Contato</a></li>
+            </ul>
+        </nav>
+        
+        <div class="seletor-temas">
+            <button onclick="mudarTema('tema-espaco')" class="btn-tema">Espaço</button>
+            <button onclick="mudarTema('tema-claro')" class="btn-tema">Claro</button>
+            <button onclick="mudarTema('tema-cyber')" class="btn-tema">Cyberpunk</button>
+        </div>
+    </header>
+
+    <main>
+        
+        <section id="problema" class="section-container">
             <div class="section-content">
                 <span class="section-badge">Etapa 01</span>
                 <h2>O Problema</h2>
@@ -117,7 +118,8 @@
                 <p>Sem a remoção dos detritos poderíamos ficar sem meios de comunicação, GPS e internet, elementos que hoje em dia são fundamentais no nosso cotidiano tanto em tarefas simples ou até mesmo no avanço tecnológico.</p>
             </div>
         </section>
-         <section id="quiz" class="section-container bloco-quiz-container">
+
+        <section id="quiz" class="section-container bloco-quiz-container">
             <div class="quiz-embrulho">
                 <span class="section-badge">Interativo</span>
                 <h2>Quiz Espacial: Sustentabilidade da Órbita</h2>
@@ -131,6 +133,7 @@
                 <div id="caixa-resultado-quiz" class="escondido"></div>
             </div>
         </section>
+
         <section id="contato" class="section-container bg-alt bloco-contato-container">
             <div class="form-embrulho">
                 <span class="section-badge">Contato</span>
@@ -162,15 +165,13 @@
             </div>
         </section>
 
+    </main>
 
-</main>
-
-<footer class="footer">
+    <footer class="footer">
         <p>INFINITE DREAMS &copy; 2026. Todos os direitos reservados.</p>
         <p class="integrantes">Integrantes: Matheus Akira (RM: 572830) | João Vitor Batista de Mattos (RM: 571389) | Kelvyn Lukas Junqueira Da Silva (RM: 572950)</p>
     </footer>
-<!-- Js Externo  -->
-    <script src="./src/js/script,js"></script>
-    
+
+    <script src="./src/js/script.js"></script>
 </body>
 </html>

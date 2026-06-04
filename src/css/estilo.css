@@ -325,3 +325,27 @@ p {
     color: #f1f5f9;
     font-weight: 600;
 }
+/* --- RESPONSIVIDADE --- */
+@media (max-width: 768px) {
+    .header {
+        flex-direction: column;
+        gap: 15px;
+        padding: 15px;
+    }
+    .nav-links {
+        gap: 10px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    .seletor-temas {
+        margin-top: 5px;
+    }
+    .section-container, .bg-alt {
+        flex-direction: column;
+        padding: 60px 20px;
+        gap: 30px;
+    }
+    .section-container:nth-child(even) {
+        flex-direction: column-reverse;
+    }
+}

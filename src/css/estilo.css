@@ -5,3 +5,12 @@
     box-sizing: border-box;
 }
 
+/* --- CONFIGURAÇÃO DE 3 OPÇÕES DE COR (TEMA) DE FUNDO --- */
+.tema-espaco {
+    --bg-light: #050000;          
+    --bg-alt: #0b0f19;            
+    --text-main: #ffffff;          
+    --text-muted: #008000;         
+    --badge-bg: #1e293b;           
+    --accent: #008000;
+}

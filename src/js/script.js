@@ -3,4 +3,12 @@ document.addEventListener('DOMContentLoaded', () => {
     // Seleciona todas as seções e os itens do menu de navegação
     const sections = document.querySelectorAll('section');
     const navItems = document.querySelectorAll('.nav-item');
-    
+
+    // Função para destacar qual seção o usuário está visualizando
+    window.addEventListener('scroll', () => {
+        let currentSectionId = '';
+
+        sections.forEach(section => {
+            const sectionTop = section.offsetTop;
+            const sectionHeight = section.clientHeight;
+          

@@ -14,6 +14,7 @@
     --badge-bg: #1e293b;           
     --accent: #008000;
 }
+
 .tema-claro {
     --bg-light: #f8fafc;          
     --bg-alt: #e2e8f0;            
@@ -31,6 +32,7 @@
     --badge-bg: #000000;           
     --accent: #ff007f;
 }
+
 /* --- ESTILOS GERAIS DEVIDAMENTE ACOPLADOS --- */
 html {
     scroll-behavior: smooth; 
@@ -42,6 +44,7 @@ body {
     line-height: 2.0;
     transition: background-color 0.4s ease, color 0.4s ease;
 }
+
 /* --- HEADER & MENU --- */
 .header {
     position: sticky;
@@ -66,6 +69,7 @@ body {
     list-style: none;
     gap: 20px;
 }
+
 .nav-links a {
     text-decoration: none;
     color: #94a3b8;
@@ -102,6 +106,7 @@ body {
     background-color: var(--text-muted);
     color: #ffffff;
 }
+
 /* --- ESTRUTURA DAS SEÇÕES COM FLEXBOX --- */
 .section-container {
     max-width: 1100px;
@@ -118,7 +123,6 @@ body {
     padding-left: calc((100% - 1100px) / 2 + 40px);
     padding-right: calc((100% - 1100px) / 2 + 40px);
 }
-
 .section-content {
     flex: 1;
 }
@@ -134,6 +138,7 @@ body {
     border-radius: 12px;
     box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
 }
+
 .section-badge {
     display: inline-block;
     background-color: var(--badge-bg);
@@ -157,6 +162,7 @@ p {
     color: var(--text-main);
     margin-bottom: 15px;
 }
+
 /* --- DESIGN DO SLIDESHOW (3 IMAGENS) --- */
 .slideshow-container {
     flex: 1;
@@ -188,6 +194,7 @@ p {
     padding: 10px;
     font-size: 0.9rem;
 }
+
 .anterior, .proximo {
     cursor: pointer;
     position: absolute;
@@ -212,6 +219,7 @@ p {
     from { opacity: 0.4; }
     to { opacity: 1; }
 }
+
 /* --- DESIGN DO QUIZ INTERATIVO --- */
 .bloco-quiz-container, .bloco-contato-container {
     display: flex;
@@ -265,6 +273,7 @@ p {
 #btn-validar-quiz:hover, #btn-submeter-form:hover {
     filter: brightness(1.2);
 }
+
 /* --- INTERFACES DE FEEDBACK (ERROS E SUCESSOS) --- */
 .mensagem-erro-campo {
     color: #f87171;
@@ -294,6 +303,7 @@ p {
     text-align: center;
     font-weight: bold;
 }
+
 /* Estilização dos inputs do formulário */
 .controle-campo {
     display: flex;
@@ -312,6 +322,7 @@ p {
     color: #ffffff;
     font-family: inherit;
 }
+
 /* --- RODAPÉ --- */
 .footer {
     background-color: #0f172a;
@@ -325,6 +336,7 @@ p {
     color: #f1f5f9;
     font-weight: 600;
 }
+
 /* --- RESPONSIVIDADE --- */
 @media (max-width: 768px) {
     .header {

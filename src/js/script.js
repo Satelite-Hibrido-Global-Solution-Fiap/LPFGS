@@ -30,6 +30,7 @@ document.addEventListener('DOMContentLoaded', () => {
     // Inicializa o gerador dinâmico do Quiz ao carregar a página completamente
     construirQuizEstrutura();
 });
+
 // ==========================================================================
 // A. CONTROLE DE ALTERNÂNCIA DE COR DE FUNDO (TEMA)
 // ==========================================================================
@@ -189,9 +190,4 @@ if (formularioContato) {
         }
     });
 }
-
-
-
-
-
-          
+         

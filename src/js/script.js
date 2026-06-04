@@ -132,5 +132,58 @@ function validarResultadoQuiz() {
     painelResultado.className = "caixa-resultado-visivel";
 }
 
+// ==========================================
+// D. VALIDAÇÃO DE CAMPOS DE FORMULÁRIO (IMPEDIR VAZIOS)
+// ==========================================
+const formularioContato = document.getElementById('form-contato-fale');
+if (formularioContato) {
+    formularioContato.addEventListener('submit', function(evento) {
+        evento.preventDefault(); // Retém o envio nativo do navegador
+        
+        const inputNome = document.getElementById('txt-nome');
+        const inputEmail = document.getElementById('txt-email');
+        const inputMensagem = document.getElementById('txt-mensagem');
+        
+        let validacaoGeralStatus = true;
+
+        // Validação - Campo Nome Vazio
+        if (inputNome.value.trim() === "") {
+            document.getElementById('erro-txt-nome').style.display = "block";
+            validacaoGeralStatus = false;
+        } else {
+            document.getElementById('erro-txt-nome').style.display = "none";
+        }
+
+        // Validação - Campo Email Vazio
+        if (inputEmail.value.trim() === "") {
+            document.getElementById('erro-txt-email').style.display = "block";
+            validacaoGeralStatus = false;
+        } else {
+            document.getElementById('erro-txt-email').style.display = "none";
+        }
+
+        // Validação - Campo Mensagem Vazio
+        if (inputMensagem.value.trim() === "") {
+            document.getElementById('erro-txt-mensagem').style.display = "block";
+            validacaoGeralStatus = false;
+        } else {
+            document.getElementById('erro-txt-mensagem').style.display = "none";
+        }
+
+        // Caso todos os campos estejam preenchidos com sucesso
+        if (validacaoGeralStatus) {
+            const alertaSucesso = document.getElementById('painel-sucesso-form');
+            alertaSucesso.className = "painel-sucesso-visivel";
+            this.reset(); // Limpa as caixas de texto
+            
+            setTimeout(() => {
+                alertaSucesso.className = "escondido";
+            }, 5000);
+        }
+    });
+}
+
+
+
 
           

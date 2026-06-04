@@ -130,6 +130,37 @@
                 <div id="caixa-resultado-quiz" class="escondido"></div>
             </div>
         </section>
+        <section id="contato" class="section-container bg-alt bloco-contato-container">
+            <div class="form-embrulho">
+                <span class="section-badge">Contato</span>
+                <h2>Infinite Dreams - Parcerias</h2>
+                <p>Deseja colaborar com o projeto ou receber informativos sobre as operações do satélite? Deixe seus dados abaixo:</p>
+                
+                <form id="form-contato-fale">
+                    <div class="controle-campo">
+                        <label for="txt-nome">Nome Completo:</label>
+                        <input type="text" id="txt-nome" placeholder="Digite seu nome">
+                        <span class="mensagem-erro-campo" id="erro-txt-nome">O campo nome não pode ser enviado vazio.</span>
+                    </div>
+
+                    <div class="controle-campo">
+                        <label for="txt-email">E-mail de Contato:</label>
+                        <input type="text" id="txt-email" placeholder="exemplo@fiap.com.br">
+                        <span class="mensagem-erro-campo" id="erro-txt-email">O campo e-mail não pode ser enviado vazio.</span>
+                    </div>
+
+                    <div class="controle-campo">
+                        <label for="txt-mensagem">Mensagem / Intenção de Suporte:</label>
+                        <textarea id="txt-mensagem" rows="4" placeholder="Escreva aqui como sua empresa ou instituição deseja cooperar..."></textarea>
+                        <span class="mensagem-erro-campo" id="erro-txt-mensagem">O campo mensagem não pode ser enviado vazio.</span>
+                    </div>
+
+                    <button type="submit" id="btn-submeter-form">Enviar Mensagem de Suporte</button>
+                </form>
+                <div id="painel-sucesso-form" class="escondido">Formulário validado e enviado com sucesso! Obrigado pelo contato.</div>
+            </div>
+        </section>
+
 
 </main>
 

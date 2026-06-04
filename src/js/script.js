@@ -11,7 +11,7 @@ document.addEventListener('DOMContentLoaded', () => {
         sections.forEach(section => {
             const sectionTop = section.offsetTop;
             const sectionHeight = section.clientHeight;
-            
+
              // Remove a classe 'active' de todos os links e adiciona no link atual
         navItems.forEach(link => {
             link.classList.remove('active');
@@ -20,5 +20,8 @@ document.addEventListener('DOMContentLoaded', () => {
             }
         });
     });
+    // Inicializa o gerador dinâmico do Quiz ao carregar a página completamente
+    construirQuizEstrutura();
+});
 
           

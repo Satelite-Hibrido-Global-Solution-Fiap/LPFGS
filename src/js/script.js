@@ -12,7 +12,13 @@ document.addEventListener('DOMContentLoaded', () => {
             const sectionTop = section.offsetTop;
             const sectionHeight = section.clientHeight;
 
-             // Remove a classe 'active' de todos os links e adiciona no link atual
+            // Verifica se o scroll atual está dentro dos limites da seção
+            if (window.scrollY >= (sectionTop - sectionHeight / 3)) {
+                currentSectionId = section.getAttribute('id');
+            }
+        });
+
+        // Remove a classe 'active' de todos os links e adiciona no link atual
         navItems.forEach(link => {
             link.classList.remove('active');
             if (link.getAttribute('href').includes(currentSectionId)) {
@@ -20,6 +26,7 @@ document.addEventListener('DOMContentLoaded', () => {
             }
         });
     });
+
     // Inicializa o gerador dinâmico do Quiz ao carregar a página completamente
     construirQuizEstrutura();
 });
@@ -182,6 +189,7 @@ if (formularioContato) {
         }
     });
 }
+
 
 
 

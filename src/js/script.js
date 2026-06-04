@@ -23,5 +23,13 @@ document.addEventListener('DOMContentLoaded', () => {
     // Inicializa o gerador dinâmico do Quiz ao carregar a página completamente
     construirQuizEstrutura();
 });
+// ==========================================================================
+// A. CONTROLE DE ALTERNÂNCIA DE COR DE FUNDO (TEMA)
+// ==========================================================================
+function mudarTema(classeAlvo) {
+    // Limpa os estilos aplicados por temas anteriores e injeta o selecionado
+    document.body.className = '';
+    document.body.classList.add(classeAlvo);
+}
 
           
